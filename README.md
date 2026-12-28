@@ -11,6 +11,7 @@
 <code><a href="https://tcg-shop-backend-git-main-davidcarmonaarrabals-projects.vercel.app/"><img height="60" src="https://github.com/davidcarmonaarrabal/davidcarmonaarrabal/blob/b4220862a8c699426fe5a2d75b7d97bf06aedb33/img/Logo1.png"></a></code>
 <code><a href="https://github.com/davidcarmonaarrabal/JuegoCartasMemoria.git"><img height="60" src="https://github.com/davidcarmonaarrabal/davidcarmonaarrabal/blob/da1ac0f54c81dadcae2270f861c8bc0b1b72148e/img/Jojo_Flecha_3%20(1).png?raw=true"></a></code>
 <code><a href="https://github.com/davidcarmonaarrabal/CardPNGMaker"><img height="60" src="https://github.com/davidcarmonaarrabal/davidcarmonaarrabal/blob/b0f2c563fde1559111ee3ecf74d402b78ccc97a9/img/337948.png"></a></code>
+<code><a href="https://github.com/davidcarmonaarrabal/fundario"><img height="60" src="https://github.com/davidcarmonaarrabal/davidcarmonaarrabal/blob/main/img/fundario-icono-transparente-4096.png?raw=true"></a></code>
 
 ## Currently working on: 🔭
 <code><a href="https://davidca.es/es"><img height="60" src="https://github.com/davidcarmonaarrabal/davidcarmonaarrabal/blob/550cebff9e46e2abe9c25cdbcf5ef2f9852bd9ff/img/iconredondo.png?raw=true"></a></code>
@@ -46,6 +47,8 @@
 <code><a href="https://tailwindcss.com/"><img height="60" src="https://github.com/davidcarmonaarrabal/davidcarmonaarrabal/blob/4d8830abba2d92bb0d25cb459a614d9296960d94/img/tailwind.png?raw=true"></a></code>
 <code><a href="https://upstash.com/docs/introduction"><img height="60" src="https://github.com/davidcarmonaarrabal/davidcarmonaarrabal/blob/71ea47abdd32ee00d7a511f4b00a8628a7f8047b/img/apple-touch-icon.png?raw=true"></a></code>
 <code><a href="https://cloudinary.com/"><img height="60" src="https://github.com/davidcarmonaarrabal/davidcarmonaarrabal/blob/70e5c73119142865add4320a41bde57c6fcbca89/img/channels4_profile.jpg"></a></code>
+<code><a href="https://claude.com/"><img height="60" src="https://github.com/davidcarmonaarrabal/davidcarmonaarrabal/blob/main/img/claude.svg?raw=true"></a></code>
+<code><a href="https://supabase.com/"><img height="60" src="https://github.com/davidcarmonaarrabal/davidcarmonaarrabal/blob/main/img/supabase.svg?raw=true"></a></code>
 
 ## Digital Skills 🎥:
 <code><a href="https://www.adobe.com/es/products/photoshop.html"><img height="60" src="https://github.com/davidcarmonaarrabal/davidcarmonaarrabal/blob/31219beb414b3b84f3f40e7a6e8ccb21d6f68f90/img/Adobe_Photoshop_CC_icon.svg.png?raw=true"></a></code>
